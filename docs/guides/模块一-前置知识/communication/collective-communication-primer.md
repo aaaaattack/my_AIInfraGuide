@@ -297,13 +297,7 @@ GPU3: [1,2,3,4]    GPU3: [16]   (第 3 片归约结果)
 
 Ring AllReduce 把所有节点排成一个**逻辑环**，每个节点既向下一个节点发送数据，也从上一个节点接收数据，让所有链路同时工作。
 
-```mermaid
-graph LR
-    R0["rank 0"] --> R1["rank 1"]
-    R1 --> R2["rank 2"]
-    R2 --> R3["rank 3"]
-    R3 --> R0
-```
+![5.2 环形拓扑：让所有链路都忙起来](../../../../public/images/mermaid/255ca1afe3877cf0.svg)
 
 整个过程分两个阶段，以 4 个节点、每个节点持有 $[a, b, c, d]$ 四份数据（各负责一片）为例：
 
@@ -333,16 +327,7 @@ $$
 
 Ring AllReduce 延迟是 $O(N)$ 的。在数据量很小（如同步一个标量 loss）的场景下，延迟而非带宽才是瓶颈。Tree AllReduce 以树形拓扑组织通信，将延迟降至 $O(\log N)$。
 
-```mermaid
-graph TD
-    R0["rank 0（根）"]
-    R1["rank 1"] --> R0
-    R2["rank 2"] --> R0
-    R3["rank 3"] --> R1
-    R4["rank 4"] --> R1
-    R5["rank 5"] --> R2
-    R6["rank 6"] --> R2
-```
+![6. Tree AllReduce：低延迟的另一种思路](../../../../public/images/mermaid/e28b78a18c2fa011.svg)
 
 **Reduce 阶段**（叶 → 根）：从叶节点向根节点逐层归约，共 $\lceil \log_2 N \rceil$ 步。
 **Broadcast 阶段**（根 → 叶）：从根节点向叶节点逐层广播，同样 $\lceil \log_2 N \rceil$ 步。
@@ -361,18 +346,7 @@ graph TD
 
 训练性能的理论上限是：计算和通信完全并行，通信延迟被"藏进"计算时间里。核心思想是：**在 GPU 反向传播计算后续层梯度的同时，并行传输已就绪的前面层梯度**。
 
-```mermaid
-sequenceDiagram
-    participant GPU as GPU 计算
-    participant NET as 网络传输
-    GPU->>GPU: 反向传播：第 L 层梯度就绪
-    GPU->>NET: 触发 AllReduce 第 L 层（异步）
-    GPU->>GPU: 反向传播：第 L-1 层梯度就绪
-    Note over GPU,NET: 通信与计算并行进行
-    NET-->>GPU: 第 L 层 AllReduce 完成
-    GPU->>NET: 触发 AllReduce 第 L-1 层（异步）
-    GPU->>GPU: 反向传播：第 L-2 层梯度就绪
-```
+![7. 通信与计算 Overlap](../../../../public/images/mermaid/a9662c38c1b8b98a.svg)
 
 在 PyTorch DDP 中，这一 Overlap 通过 **bucket 机制**自动实现：模型参数被分组为若干 bucket，一个 bucket 内所有参数的梯度计算完毕后，立即异步触发 AllReduce，而无需等待整个模型的梯度全部就绪。
 

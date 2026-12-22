@@ -35,13 +35,7 @@ tags: ["GPU", "NVIDIA", "Tensor Core", "架构演进", "AI硬件"]
 
 先看全局。NVIDIA 从 2017 年至今推出了五代面向 AI 的 GPU 架构，可以把它们想象成一条不断拓宽、提速的高速公路——每一代都在扩展车道（算力）、提升路面质量（精度支持）和建造更高效的立交桥（互联带宽）。
 
-```mermaid
-graph LR
-    V["Volta<br>2017<br>V100"] --> T["Turing<br>2018<br>T4"]
-    T --> A["Ampere<br>2020<br>A100"]
-    A --> H["Hopper<br>2022<br>H100"]
-    H --> B["Blackwell<br>2024<br>B200/GB200"]
-```
+![2. 架构演进全景图](../../../../public/images/mermaid/420cfe6696b41f62.svg)
 
 | 📊 架构 | 📅 年份 | 🖥️ 代表产品 | ⚡ 核心突破 |
 |---------|---------|-------------|------------|
@@ -372,14 +366,7 @@ FP8 Dense 算力达到 4,500 TFLOPS，约为 H100（1,979 TFLOPS）的 2.3 倍�
 
 ### 8.3 关键特性引入时间线
 
-```mermaid
-graph LR
-    V["Volta 2017"] -->|+Tensor Core| T["Turing 2018"]
-    T -->|+INT8 推理| A["Ampere 2020"]
-    A -->|+TF32, MIG, BF16| H["Hopper 2022"]
-    H -->|+FP8, Transformer Engine| B["Blackwell 2024"]
-    B -->|+FP4, 双芯封装, NVLink 5.0| F["未来..."]
-```
+![8.3 关键特性引入时间线](../../../../public/images/mermaid/4f4f9fe6ad4ff543.svg)
 
 ## 9. 如何选择合适的 GPU
 
