@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-labelledby="title desc">
+  <title id="title">AF 分离下一个 Token 的 Top-2 路由</title>
+  <desc id="desc">Attention 侧保留 KV Cache。路由器选出 E2 和 E5，向两位专家发送隐状态。两个结果返回后在 Attention 侧加权合并并加上残差，再进入下一层。</desc>
+  <defs>
+    <marker id="navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#295887"/></marker>
+    <marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#087569"/></marker>
+    <style>
+      text{font:17px 'DejaVu Sans',sans-serif;text-anchor:middle;fill:#183452}
+      .title{font-weight:bold;font-size:20px}
+      .small{font-size:15px}
+      .green{fill:#096054}
+      .a,.f{stroke-width:2.4;fill:none;stroke-linejoin:round}
+      .a{stroke:#295887;marker-end:url(#navy)}
+      .f{stroke:#087569;marker-end:url(#teal)}
+    </style>
+  </defs>
+  <rect width="900" height="438" rx="16" fill="#fff"/>
+  <rect x="16" y="16" width="380" height="406" rx="16" fill="#edf4ff"/>
+  <rect x="592" y="16" width="292" height="406" rx="16" fill="#e3f6f0"/>
+  <text x="206" y="51" class="title">A · Attention</text>
+  <text x="738" y="51" class="title green">F · MoE Experts</text>
+  <g fill="white" stroke="#6694cc" stroke-width="1.5">
+    <rect x="42" y="76" width="123" height="54" rx="9" stroke-dasharray="5 3"/>
+    <rect x="205" y="76" width="165" height="54" rx="9"/>
+    <rect x="205" y="168" width="165" height="54" rx="9"/>
+    <rect x="205" y="293" width="165" height="54" rx="9"/>
+  </g>
+  <text x="103" y="109">KV Cache</text>
+  <text x="287" y="109">Attention</text>
+  <text x="287" y="201">Router · Top-2</text>
+  <text x="287" y="326">Combine + Add</text>
+  <text x="287" y="402">Next layer</text>
+  <path class="a" d="M165 103H204"/>
+  <path class="a" d="M287 130V167"/>
+  <path class="a" d="M287 148H103V320H204"/>
+  <text x="103" y="244" stroke="#edf4ff" stroke-width="10" paint-order="stroke">Residual</text>
+  <path class="a" d="M287 347V380"/>
+  <g fill="white" stroke="#409886" stroke-width="1.5">
+    <rect x="622" y="174" width="102" height="67" rx="9"/>
+    <rect x="752" y="174" width="102" height="67" rx="9"/>
+  </g>
+  <text x="673" y="214" class="green title">E2</text>
+  <text x="803" y="214" class="green title">E5</text>
+  <path class="a" d="M370 190H478V122H673V173"/>
+  <path class="a" d="M673 122H803V173"/>
+  <text x="492" y="86" class="title">Dispatch</text>
+  <text x="492" y="108" class="small">h → E2, E5</text>
+  <path class="f" d="M673 241V320H371"/>
+  <path class="f" d="M803 241V320H673"/>
+  <text x="492" y="282" class="title green">Return</text>
+  <text x="492" y="305" class="small green">E2(h), E5(h)</text>
+  <circle cx="673" cy="122" r="4" fill="#295887"/>
+  <circle cx="673" cy="320" r="4" fill="#087569"/>
+  <circle cx="287" cy="148" r="4" fill="#295887"/>
+</svg>
