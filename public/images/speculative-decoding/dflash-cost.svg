@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">轮耗时与单位产出成本  ·  教学数据</title><desc id="desc">每段标出毫秒数。轮耗时除以推进量，得到平均每个 Token 的耗时。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">轮耗时与单位产出成本  ·  教学数据</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">每段标出毫秒数。轮耗时除以推进量，得到平均每个 Token 的耗时。</text>
+<rect x="228" y="82.5" width="118" height="33" rx="9" fill="#d3f4ea"/>
+<text x="287.0" y="105.12" font-size="18" fill="#08796f" text-anchor="middle">起草</text>
+<rect x="367" y="82.5" width="118" height="33" rx="9" fill="#dfebfc"/>
+<text x="426.0" y="105.12" font-size="18" fill="#142f4c" text-anchor="middle">验证</text>
+<rect x="506" y="82.5" width="118" height="33" rx="9" fill="#ffe9cc"/>
+<text x="565.0" y="105.12" font-size="18" fill="#ab4b0a" text-anchor="middle">其他</text>
+<text x="100" y="164.8" font-size="20" fill="#142f4c" text-anchor="middle">普通 Decode</text>
+<rect x="190" y="136.5" width="258" height="43" rx="9" fill="#dfebfc"/>
+<text x="319.0" y="163.78" font-size="17" fill="#142f4c" text-anchor="middle">10</text>
+<text x="804" y="164.46" font-size="19" fill="#142f4c" text-anchor="middle">10 ÷ 1 = 10 ms</text>
+<text x="100" y="224.8" font-size="20" fill="#142f4c" text-anchor="middle">串行草稿</text>
+<rect x="190" y="196.5" width="102" height="43" rx="9" fill="#d3f4ea"/>
+<text x="241.0" y="223.78" font-size="17" fill="#08796f" text-anchor="middle">4</text>
+<rect x="294" y="196.5" width="258" height="43" rx="9" fill="#dfebfc"/>
+<text x="423.0" y="223.78" font-size="17" fill="#142f4c" text-anchor="middle">10</text>
+<rect x="554" y="196.5" width="24" height="43" rx="9" fill="#ffe9cc"/>
+<text x="566.0" y="223.78" font-size="17" fill="#ab4b0a" text-anchor="middle">1</text>
+<text x="804" y="224.46" font-size="19" fill="#142f4c" text-anchor="middle">15 ÷ 3 = 5 ms</text>
+<text x="100" y="284.8" font-size="20" fill="#142f4c" text-anchor="middle">并行块草稿</text>
+<rect x="190" y="256.5" width="50" height="43" rx="9" fill="#d3f4ea"/>
+<text x="215.0" y="283.78" font-size="17" fill="#08796f" text-anchor="middle">2</text>
+<rect x="242" y="256.5" width="414" height="43" rx="9" fill="#dfebfc"/>
+<text x="449.0" y="283.78" font-size="17" fill="#142f4c" text-anchor="middle">16</text>
+<rect x="658" y="256.5" width="50" height="43" rx="9" fill="#ffe9cc"/>
+<text x="683.0" y="283.78" font-size="17" fill="#ab4b0a" text-anchor="middle">2</text>
+<text x="804" y="284.46" font-size="19" fill="#142f4c" text-anchor="middle">20 ÷ 5 = 4 ms</text>
+</g></svg>

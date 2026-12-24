@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">沿同一条请求追踪候选的生命周期</title><desc id="desc">候选在当前步生成，进入下一步调度后才由 Target 验证。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">沿同一条请求追踪候选的生命周期</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">候选在当前步生成，进入下一步调度后才由 Target 验证。</text>
+<text x="95" y="134.8" font-size="20" fill="#47637e" text-anchor="middle">第 t 步</text>
+<rect x="172" y="97.0" width="159" height="62" rx="9" fill="#dfebfc"/>
+<text x="251.5" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">Target 前向</text>
+<rect x="355" y="97.0" width="159" height="62" rx="9" fill="#ffe9cc"/>
+<text x="434.5" y="134.8" font-size="20" fill="#ab4b0a" text-anchor="middle">验收上一轮</text>
+<path d="M333 128 L345 128" stroke="#47637e" stroke-width="2"/>
+<path d="M343 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="538" y="97.0" width="159" height="62" rx="9" fill="#d3f4ea"/>
+<text x="617.5" y="134.8" font-size="20" fill="#08796f" text-anchor="middle">DFlash 起草</text>
+<path d="M516 128 L528 128" stroke="#47637e" stroke-width="2"/>
+<path d="M526 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="721" y="97.0" width="159" height="62" rx="9" fill="#dfebfc"/>
+<text x="800.5" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">候选 ID</text>
+<path d="M699 128 L711 128" stroke="#47637e" stroke-width="2"/>
+<path d="M709 123l9 5 -9 5Z" fill="#47637e"/>
+<text x="95" y="258.8" font-size="20" fill="#47637e" text-anchor="middle">第 t + 1 步</text>
+<rect x="172" y="221.0" width="159" height="62" rx="9" fill="#dfebfc"/>
+<text x="251.5" y="258.8" font-size="20" fill="#142f4c" text-anchor="middle">调度选入</text>
+<rect x="355" y="221.0" width="159" height="62" rx="9" fill="#ffe9cc"/>
+<text x="434.5" y="258.8" font-size="20" fill="#ab4b0a" text-anchor="middle">Target 验证</text>
+<path d="M333 252 L345 252" stroke="#47637e" stroke-width="2"/>
+<path d="M343 247l9 5 -9 5Z" fill="#47637e"/>
+<rect x="538" y="221.0" width="159" height="62" rx="9" fill="#d3f4ea"/>
+<text x="617.5" y="258.8" font-size="20" fill="#08796f" text-anchor="middle">提交前缀</text>
+<path d="M516 252 L528 252" stroke="#47637e" stroke-width="2"/>
+<path d="M526 247l9 5 -9 5Z" fill="#47637e"/>
+<rect x="721" y="221.0" width="159" height="62" rx="9" fill="#dfebfc"/>
+<text x="800.5" y="258.8" font-size="20" fill="#142f4c" text-anchor="middle">继续起草</text>
+<path d="M699 252 L711 252" stroke="#47637e" stroke-width="2"/>
+<path d="M709 247l9 5 -9 5Z" fill="#47637e"/>
+<path d="M800 159 L800 189" stroke="#47637e" stroke-width="2"/>
+<path d="M800 189 L249 189" stroke="#47637e" stroke-width="2"/>
+<path d="M249 189 L249 215" stroke="#47637e" stroke-width="2"/>
+<path d="M244 210l5 9 5 -9Z" fill="#47637e"/>
+</g></svg>

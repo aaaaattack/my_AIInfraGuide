@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">页大小为 4 时，两条请求如何跨页</title><desc id="desc">同一行内从左到右读。每次跨过页边界，都要重新查询该请求的页表。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">页大小为 4 时，两条请求如何跨页</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">同一行内从左到右读。每次跨过页边界，都要重新查询该请求的页表。</text>
+<text x="92" y="112.46" font-size="19" fill="#47637e" text-anchor="middle">请求</text>
+<text x="252" y="112.46" font-size="19" fill="#47637e" text-anchor="middle">逻辑位置</text>
+<text x="494" y="112.46" font-size="19" fill="#47637e" text-anchor="middle">物理页号</text>
+<text x="748" y="112.46" font-size="19" fill="#47637e" text-anchor="middle">物理槽位</text>
+<text x="92" y="183.84" font-size="26" fill="#142f4c" text-anchor="middle">A</text>
+<rect x="147" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="171.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">6</text>
+<rect x="200" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="224.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">7</text>
+<rect x="253" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="277.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">8</text>
+<rect x="306" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="330.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">9</text>
+<rect x="390" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="414.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">3</text>
+<rect x="443" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="467.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">3</text>
+<rect x="496" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="520.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">12</text>
+<rect x="549" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="573.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">12</text>
+<rect x="644" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="668.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">14</text>
+<rect x="697" y="147.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="721.5" y="182.48" font-size="22" fill="#142f4c" text-anchor="middle">15</text>
+<rect x="750" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="774.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">48</text>
+<rect x="803" y="147.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="827.5" y="182.48" font-size="22" fill="#08796f" text-anchor="middle">49</text>
+<path d="M360 175 L379 175" stroke="#47637e" stroke-width="2"/>
+<path d="M377 170l9 5 -9 5Z" fill="#47637e"/>
+<path d="M605 175 L631 175" stroke="#47637e" stroke-width="2"/>
+<path d="M629 170l9 5 -9 5Z" fill="#47637e"/>
+<text x="92" y="265.84" font-size="26" fill="#142f4c" text-anchor="middle">B</text>
+<rect x="147" y="229.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="171.5" y="264.48" font-size="22" fill="#142f4c" text-anchor="middle">3</text>
+<rect x="200" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="224.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">4</text>
+<rect x="253" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="277.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">5</text>
+<rect x="306" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="330.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">6</text>
+<rect x="390" y="229.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="414.5" y="264.48" font-size="22" fill="#142f4c" text-anchor="middle">7</text>
+<rect x="443" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="467.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">5</text>
+<rect x="496" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="520.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">5</text>
+<rect x="549" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="573.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">5</text>
+<rect x="644" y="229.5" width="49" height="55" rx="9" fill="#dfebfc"/>
+<text x="668.5" y="264.48" font-size="22" fill="#142f4c" text-anchor="middle">31</text>
+<rect x="697" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="721.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">20</text>
+<rect x="750" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="774.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">21</text>
+<rect x="803" y="229.5" width="49" height="55" rx="9" fill="#d3f4ea"/>
+<text x="827.5" y="264.48" font-size="22" fill="#08796f" text-anchor="middle">22</text>
+<path d="M360 257 L379 257" stroke="#47637e" stroke-width="2"/>
+<path d="M377 252l9 5 -9 5Z" fill="#47637e"/>
+<path d="M605 257 L631 257" stroke="#47637e" stroke-width="2"/>
+<path d="M629 252l9 5 -9 5Z" fill="#47637e"/>
+</g></svg>

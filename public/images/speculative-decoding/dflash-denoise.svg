@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">从掩码到候选块</title><desc id="desc">M 表示占位符。底部只起草一次，因果验证负责决定能提交的前缀。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">从掩码到候选块</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">M 表示占位符。底部只起草一次，因果验证负责决定能提交的前缀。</text>
+<text x="100" y="138.48" font-size="22" fill="#142f4c" text-anchor="middle">多轮去噪</text>
+<rect x="180" y="98.0" width="151" height="66" rx="9" fill="#e9eef4"/>
+<text x="255.5" y="137.8" font-size="20" fill="#142f4c" text-anchor="middle">M M M M</text>
+<rect x="361" y="98.0" width="151" height="66" rx="9" fill="#dfebfc"/>
+<text x="436.5" y="137.8" font-size="20" fill="#142f4c" text-anchor="middle">甲 M M M</text>
+<path d="M334 131 L350 131" stroke="#47637e" stroke-width="2"/>
+<path d="M348 126l9 5 -9 5Z" fill="#47637e"/>
+<rect x="542" y="98.0" width="151" height="66" rx="9" fill="#dfebfc"/>
+<text x="617.5" y="137.8" font-size="20" fill="#142f4c" text-anchor="middle">甲 乙 M 丁</text>
+<path d="M515 131 L531 131" stroke="#47637e" stroke-width="2"/>
+<path d="M529 126l9 5 -9 5Z" fill="#47637e"/>
+<rect x="723" y="98.0" width="151" height="66" rx="9" fill="#d3f4ea"/>
+<text x="798.5" y="137.8" font-size="20" fill="#08796f" text-anchor="middle">甲 乙 丙 丁</text>
+<path d="M696 131 L712 131" stroke="#47637e" stroke-width="2"/>
+<path d="M710 126l9 5 -9 5Z" fill="#47637e"/>
+<text x="100" y="258.48" font-size="22" fill="#142f4c" text-anchor="middle">单步起草</text>
+<rect x="180" y="218.0" width="151" height="66" rx="9" fill="#e9eef4"/>
+<text x="255.5" y="257.8" font-size="20" fill="#142f4c" text-anchor="middle">M M M M</text>
+<rect x="361" y="218.0" width="151" height="66" rx="9" fill="#dfebfc"/>
+<text x="436.5" y="257.8" font-size="20" fill="#142f4c" text-anchor="middle">甲 乙 丙 丁</text>
+<path d="M334 251 L350 251" stroke="#47637e" stroke-width="2"/>
+<path d="M348 246l9 5 -9 5Z" fill="#47637e"/>
+<rect x="542" y="218.0" width="151" height="66" rx="9" fill="#ffe9cc"/>
+<text x="617.5" y="257.8" font-size="20" fill="#ab4b0a" text-anchor="middle">因果验证</text>
+<path d="M515 251 L531 251" stroke="#47637e" stroke-width="2"/>
+<path d="M529 246l9 5 -9 5Z" fill="#47637e"/>
+<rect x="723" y="218.0" width="151" height="66" rx="9" fill="#d3f4ea"/>
+<text x="798.5" y="257.8" font-size="20" fill="#08796f" text-anchor="middle">提交前缀</text>
+<path d="M696 251 L712 251" stroke="#47637e" stroke-width="2"/>
+<path d="M710 246l9 5 -9 5Z" fill="#47637e"/>
+</g></svg>

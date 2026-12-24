@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">从跨层投影到分页 KV 写入</title><desc id="desc">颜色区分 K 与 V。每层按各自的页表与槽位写入，K 在写入前还要归一化和旋转。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">从跨层投影到分页 KV 写入</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">颜色区分 K 与 V。每层按各自的页表与槽位写入，K 在写入前还要归一化和旋转。</text>
+<text x="141" y="107.14" font-size="21" fill="#47637e" text-anchor="middle">行优先</text>
+<text x="445" y="107.14" font-size="21" fill="#47637e" text-anchor="middle">层优先</text>
+<text x="770" y="107.14" font-size="21" fill="#47637e" text-anchor="middle">物理缓存</text>
+<rect x="31" y="137.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="57.5" y="170.12" font-size="18" fill="#142f4c" text-anchor="middle">K0</text>
+<rect x="335" y="137.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="361.5" y="170.12" font-size="18" fill="#142f4c" text-anchor="middle">K0</text>
+<rect x="87" y="137.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="113.5" y="170.12" font-size="18" fill="#08796f" text-anchor="middle">V0</text>
+<rect x="391" y="137.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="417.5" y="170.12" font-size="18" fill="#142f4c" text-anchor="middle">K0</text>
+<rect x="143" y="137.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="169.5" y="170.12" font-size="18" fill="#142f4c" text-anchor="middle">K1</text>
+<rect x="447" y="137.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="473.5" y="170.12" font-size="18" fill="#08796f" text-anchor="middle">V0</text>
+<rect x="199" y="137.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="225.5" y="170.12" font-size="18" fill="#08796f" text-anchor="middle">V1</text>
+<rect x="503" y="137.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="529.5" y="170.12" font-size="18" fill="#08796f" text-anchor="middle">V0</text>
+<text x="142" y="209.44" font-size="16" fill="#47637e" text-anchor="middle">行 0</text>
+<text x="445" y="209.44" font-size="16" fill="#47637e" text-anchor="middle">层 0</text>
+<rect x="659" y="137.5" width="218" height="53" rx="9" fill="#ffe9cc"/>
+<text x="768.0" y="170.46" font-size="19" fill="#ab4b0a" text-anchor="middle">层 0  ·  按槽位散写</text>
+<path d="M568 164 L644 164" stroke="#47637e" stroke-width="2"/>
+<path d="M642 159l9 5 -9 5Z" fill="#47637e"/>
+<rect x="31" y="221.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="57.5" y="254.12" font-size="18" fill="#142f4c" text-anchor="middle">K0</text>
+<rect x="335" y="221.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="361.5" y="254.12" font-size="18" fill="#142f4c" text-anchor="middle">K1</text>
+<rect x="87" y="221.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="113.5" y="254.12" font-size="18" fill="#08796f" text-anchor="middle">V0</text>
+<rect x="391" y="221.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="417.5" y="254.12" font-size="18" fill="#142f4c" text-anchor="middle">K1</text>
+<rect x="143" y="221.5" width="53" height="53" rx="9" fill="#dfebfc"/>
+<text x="169.5" y="254.12" font-size="18" fill="#142f4c" text-anchor="middle">K1</text>
+<rect x="447" y="221.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="473.5" y="254.12" font-size="18" fill="#08796f" text-anchor="middle">V1</text>
+<rect x="199" y="221.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="225.5" y="254.12" font-size="18" fill="#08796f" text-anchor="middle">V1</text>
+<rect x="503" y="221.5" width="53" height="53" rx="9" fill="#d3f4ea"/>
+<text x="529.5" y="254.12" font-size="18" fill="#08796f" text-anchor="middle">V1</text>
+<text x="142" y="293.44" font-size="16" fill="#47637e" text-anchor="middle">行 1</text>
+<text x="445" y="293.44" font-size="16" fill="#47637e" text-anchor="middle">层 1</text>
+<rect x="659" y="221.5" width="218" height="53" rx="9" fill="#ffe9cc"/>
+<text x="768.0" y="254.46" font-size="19" fill="#ab4b0a" text-anchor="middle">层 1  ·  按槽位散写</text>
+<path d="M568 248 L644 248" stroke="#47637e" stroke-width="2"/>
+<path d="M642 243l9 5 -9 5Z" fill="#47637e"/>
+<path d="M261 204 L320 204" stroke="#47637e" stroke-width="2"/>
+<path d="M318 199l9 5 -9 5Z" fill="#47637e"/>
+</g></svg>

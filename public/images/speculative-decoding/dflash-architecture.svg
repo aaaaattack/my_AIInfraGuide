@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">两路输入如何在草稿层汇合</title><desc id="desc">上下文提供 K/V，块内同时生成 Q、K、V。输出头只处理候选行。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">两路输入如何在草稿层汇合</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">上下文提供 K/V，块内同时生成 Q、K、V。输出头只处理候选行。</text>
+<rect x="30" y="102.0" width="178" height="46" rx="9" fill="#dfebfc"/>
+<text x="119.0" y="131.8" font-size="20" fill="#142f4c" text-anchor="middle">Target 五层特征</text>
+<rect x="238" y="102.0" width="148" height="46" rx="9" fill="#dfebfc"/>
+<text x="312.0" y="131.8" font-size="20" fill="#142f4c" text-anchor="middle">拼接 + 投影</text>
+<rect x="416" y="102.0" width="120" height="46" rx="9" fill="#dfebfc"/>
+<text x="476.0" y="131.8" font-size="20" fill="#142f4c" text-anchor="middle">历史 K/V</text>
+<path d="M210 125 L227 125" stroke="#47637e" stroke-width="2"/>
+<path d="M225 120l9 5 -9 5Z" fill="#47637e"/>
+<path d="M389 125 L406 125" stroke="#47637e" stroke-width="2"/>
+<path d="M404 120l9 5 -9 5Z" fill="#47637e"/>
+<path d="M540 125 L571 125" stroke="#47637e" stroke-width="2"/>
+<path d="M569 120l9 5 -9 5Z" fill="#47637e"/>
+<rect x="30" y="227.0" width="178" height="46" rx="9" fill="#d3f4ea"/>
+<text x="119.0" y="256.8" font-size="20" fill="#08796f" text-anchor="middle">Anchor + 掩码</text>
+<rect x="238" y="227.0" width="148" height="46" rx="9" fill="#d3f4ea"/>
+<text x="312.0" y="256.8" font-size="20" fill="#08796f" text-anchor="middle">块内嵌入</text>
+<rect x="416" y="227.0" width="120" height="46" rx="9" fill="#d3f4ea"/>
+<text x="476.0" y="256.8" font-size="20" fill="#08796f" text-anchor="middle">Q、K、V</text>
+<path d="M210 250 L227 250" stroke="#47637e" stroke-width="2"/>
+<path d="M225 245l9 5 -9 5Z" fill="#47637e"/>
+<path d="M389 250 L406 250" stroke="#47637e" stroke-width="2"/>
+<path d="M404 245l9 5 -9 5Z" fill="#47637e"/>
+<path d="M540 250 L571 250" stroke="#47637e" stroke-width="2"/>
+<path d="M569 245l9 5 -9 5Z" fill="#47637e"/>
+<rect x="583" y="93" width="139" height="189" rx="9" fill="#142f4c"/>
+<text x="652" y="169.16" font-size="24" fill="white" text-anchor="middle">Draft</text>
+<text x="652" y="211.8" font-size="20" fill="white" text-anchor="middle">注意力 × 5</text>
+<path d="M726 187 L744 187" stroke="#47637e" stroke-width="2"/>
+<path d="M742 182l9 5 -9 5Z" fill="#47637e"/>
+<rect x="755" y="164.0" width="138" height="46" rx="9" fill="#ffe9cc"/>
+<text x="824.0" y="193.8" font-size="20" fill="#ab4b0a" text-anchor="middle">词表投影</text>
+</g></svg>

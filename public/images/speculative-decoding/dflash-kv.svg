@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">两份缓存的有效长度如何变化</title><desc id="desc">下一轮 Anchor 是“研”。它已经写入输出，下一次验证才会生成对应的 Target KV。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">两份缓存的有效长度如何变化</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">下一轮 Anchor 是“研”。它已经写入输出，下一次验证才会生成对应的 Target KV。</text>
+<text x="105" y="110.8" font-size="20" fill="#142f4c" text-anchor="middle">验证中</text>
+<rect x="194" y="83.5" width="211" height="41" rx="9" fill="#dfebfc"/>
+<text x="299.5" y="110.46" font-size="19" fill="#142f4c" text-anchor="middle">历史 128</text>
+<rect x="414" y="83.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="433.5" y="110.12" font-size="18" fill="#08796f" text-anchor="middle">A</text>
+<rect x="457" y="83.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="476.5" y="110.12" font-size="18" fill="#08796f" text-anchor="middle">我</text>
+<rect x="500" y="83.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="519.5" y="110.12" font-size="18" fill="#08796f" text-anchor="middle">喜</text>
+<rect x="543" y="83.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="562.5" y="110.12" font-size="18" fill="#08796f" text-anchor="middle">欢</text>
+<rect x="586" y="83.5" width="39" height="41" rx="9" fill="#ffe9cc"/>
+<text x="605.5" y="110.12" font-size="18" fill="#ab4b0a" text-anchor="middle">学</text>
+<rect x="629" y="83.5" width="39" height="41" rx="9" fill="#ffe9cc"/>
+<text x="648.5" y="110.12" font-size="18" fill="#ab4b0a" text-anchor="middle">习</text>
+<rect x="672" y="83.5" width="39" height="41" rx="9" fill="#ffe9cc"/>
+<text x="691.5" y="110.12" font-size="18" fill="#ab4b0a" text-anchor="middle">深</text>
+<rect x="715" y="83.5" width="39" height="41" rx="9" fill="#ffe9cc"/>
+<text x="734.5" y="110.12" font-size="18" fill="#ab4b0a" text-anchor="middle">度</text>
+<text x="827" y="110.12" font-size="18" fill="#47637e" text-anchor="middle">临时后缀</text>
+<text x="105" y="169.8" font-size="20" fill="#142f4c" text-anchor="middle">Target 回退</text>
+<rect x="194" y="142.5" width="211" height="41" rx="9" fill="#dfebfc"/>
+<text x="299.5" y="169.46" font-size="19" fill="#142f4c" text-anchor="middle">历史 128</text>
+<rect x="414" y="142.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="433.5" y="169.12" font-size="18" fill="#08796f" text-anchor="middle">A</text>
+<rect x="457" y="142.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="476.5" y="169.12" font-size="18" fill="#08796f" text-anchor="middle">我</text>
+<rect x="500" y="142.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="519.5" y="169.12" font-size="18" fill="#08796f" text-anchor="middle">喜</text>
+<rect x="543" y="142.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="562.5" y="169.12" font-size="18" fill="#08796f" text-anchor="middle">欢</text>
+<rect x="586" y="142.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="605.5" y="169.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="629" y="142.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="648.5" y="169.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="672" y="142.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="691.5" y="169.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="715" y="142.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="734.5" y="169.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<text x="827" y="169.12" font-size="18" fill="#47637e" text-anchor="middle">保留 132</text>
+<text x="105" y="228.8" font-size="20" fill="#142f4c" text-anchor="middle">Draft 回退</text>
+<rect x="194" y="201.5" width="211" height="41" rx="9" fill="#dfebfc"/>
+<text x="299.5" y="228.46" font-size="19" fill="#142f4c" text-anchor="middle">历史 128</text>
+<rect x="414" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="433.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="457" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="476.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="500" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="519.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="543" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="562.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="586" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="605.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="629" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="648.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="672" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="691.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="715" y="201.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="734.5" y="228.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<text x="827" y="228.12" font-size="18" fill="#47637e" text-anchor="middle">保留 128</text>
+<text x="105" y="287.8" font-size="20" fill="#142f4c" text-anchor="middle">Draft 补齐</text>
+<rect x="194" y="260.5" width="211" height="41" rx="9" fill="#dfebfc"/>
+<text x="299.5" y="287.46" font-size="19" fill="#142f4c" text-anchor="middle">历史 128</text>
+<rect x="414" y="260.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="433.5" y="287.12" font-size="18" fill="#08796f" text-anchor="middle">A</text>
+<rect x="457" y="260.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="476.5" y="287.12" font-size="18" fill="#08796f" text-anchor="middle">我</text>
+<rect x="500" y="260.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="519.5" y="287.12" font-size="18" fill="#08796f" text-anchor="middle">喜</text>
+<rect x="543" y="260.5" width="39" height="41" rx="9" fill="#d3f4ea"/>
+<text x="562.5" y="287.12" font-size="18" fill="#08796f" text-anchor="middle">欢</text>
+<rect x="586" y="260.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="605.5" y="287.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="629" y="260.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="648.5" y="287.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="672" y="260.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="691.5" y="287.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<rect x="715" y="260.5" width="39" height="41" rx="9" fill="#e9eef4"/>
+<text x="734.5" y="287.12" font-size="18" fill="#142f4c" text-anchor="middle">·</text>
+<text x="827" y="287.12" font-size="18" fill="#47637e" text-anchor="middle">补至 132</text>
+</g></svg>

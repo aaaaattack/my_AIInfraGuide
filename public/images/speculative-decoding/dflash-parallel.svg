@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-labelledby="title desc">
+<title id="title">提出四个候选，需要几次主干前向？</title><desc id="desc">箭头表示前后依赖。方框宽度仅表示执行顺序，实际耗时取决于硬件。</desc>
+<g font-family="Arial, WenQuanYi Zen Hei, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="370" rx="18" fill="#f7faff"/>
+<rect x="30" y="21" width="6" height="27" rx="3" fill="#08796f"/>
+<text x="50" y="42.16" font-size="24" fill="#142f4c" text-anchor="start">提出四个候选，需要几次主干前向？</text>
+<path d="M30 64 L890 64" stroke="#dce6f0" stroke-width="2"/>
+<text x="460" y="345.46" font-size="19" fill="#47637e" text-anchor="middle">箭头表示前后依赖。方框宽度仅表示执行顺序，实际耗时取决于硬件。</text>
+<text x="94" y="135.48" font-size="22" fill="#142f4c" text-anchor="middle">自回归</text>
+<rect x="168" y="105.0" width="104" height="46" rx="9" fill="#e9eef4"/>
+<text x="220.0" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">Anchor</text>
+<path d="M276 128 L302 128" stroke="#47637e" stroke-width="2"/>
+<path d="M300 123l9 5 -9 5Z" fill="#47637e"/>
+<path d="M721 128 L748 128" stroke="#47637e" stroke-width="2"/>
+<path d="M746 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="760" y="105.0" width="116" height="46" rx="9" fill="#ffe9cc"/>
+<text x="818.0" y="134.8" font-size="20" fill="#ab4b0a" text-anchor="middle">因果验证</text>
+<text x="94" y="259.48" font-size="22" fill="#142f4c" text-anchor="middle">DFlash</text>
+<rect x="168" y="229.0" width="104" height="46" rx="9" fill="#e9eef4"/>
+<text x="220.0" y="258.8" font-size="20" fill="#142f4c" text-anchor="middle">Anchor</text>
+<path d="M276 252 L302 252" stroke="#47637e" stroke-width="2"/>
+<path d="M300 247l9 5 -9 5Z" fill="#47637e"/>
+<path d="M721 252 L748 252" stroke="#47637e" stroke-width="2"/>
+<path d="M746 247l9 5 -9 5Z" fill="#47637e"/>
+<rect x="760" y="229.0" width="116" height="46" rx="9" fill="#ffe9cc"/>
+<text x="818.0" y="258.8" font-size="20" fill="#ab4b0a" text-anchor="middle">因果验证</text>
+<rect x="313" y="105.0" width="86" height="46" rx="9" fill="#dfebfc"/>
+<text x="356.0" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">词 1</text>
+<path d="M400 128 L409 128" stroke="#47637e" stroke-width="2"/>
+<path d="M407 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="417" y="105.0" width="86" height="46" rx="9" fill="#dfebfc"/>
+<text x="460.0" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">词 2</text>
+<path d="M504 128 L513 128" stroke="#47637e" stroke-width="2"/>
+<path d="M511 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="521" y="105.0" width="86" height="46" rx="9" fill="#dfebfc"/>
+<text x="564.0" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">词 3</text>
+<path d="M608 128 L617 128" stroke="#47637e" stroke-width="2"/>
+<path d="M615 123l9 5 -9 5Z" fill="#47637e"/>
+<rect x="625" y="105.0" width="86" height="46" rx="9" fill="#dfebfc"/>
+<text x="668.0" y="134.8" font-size="20" fill="#142f4c" text-anchor="middle">词 4</text>
+<rect x="313" y="205" width="399" height="92" rx="9" fill="#d3f4ea"/>
+<text x="512" y="236.14" font-size="21" fill="#08796f" text-anchor="middle">一次并行前向</text>
+<rect x="323" y="251.0" width="85" height="36" rx="9" fill="white"/>
+<text x="365.5" y="275.46" font-size="19" fill="#142f4c" text-anchor="middle">词 1</text>
+<rect x="421" y="251.0" width="85" height="36" rx="9" fill="white"/>
+<text x="463.5" y="275.46" font-size="19" fill="#142f4c" text-anchor="middle">词 2</text>
+<rect x="519" y="251.0" width="85" height="36" rx="9" fill="white"/>
+<text x="561.5" y="275.46" font-size="19" fill="#142f4c" text-anchor="middle">词 3</text>
+<rect x="617" y="251.0" width="85" height="36" rx="9" fill="white"/>
+<text x="659.5" y="275.46" font-size="19" fill="#142f4c" text-anchor="middle">词 4</text>
+</g></svg>
